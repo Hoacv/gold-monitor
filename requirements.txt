@@ -1,0 +1,8 @@
+anthropic
+yfinance
+requests
+httpx
+curl_cffi
+urllib3
+vnstock
+vnstock_chart

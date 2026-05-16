@@ -1,0 +1,7 @@
+logs/
+*.docx
+out/
+financial-services/
+__pycache__/
+*.pyc
+.env
